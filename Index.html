@@ -1,114 +1,83 @@
-
 <!DOCTYPE html>
 <html>
 <head>
-    <title>Minhaz Login Page</title>
+    <title>Minhaz | Portfolio</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
     <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-
         body {
+            margin: 0;
             font-family: Arial, sans-serif;
-            background: linear-gradient(135deg, #141e30, #243b55);
-            min-height: 100vh;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-        }
-
-        .login-box {
-            background: white;
-            padding: 40px;
-            width: 90%;
-            max-width: 380px;
-            border-radius: 15px;
-            text-align: center;
-            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
-        }
-
-        h1 {
-            color: #243b55;
-            margin-bottom: 10px;
-        }
-
-        p {
-            color: gray;
-            margin-bottom: 25px;
-        }
-
-        input {
-            width: 100%;
-            padding: 14px;
-            margin: 10px 0;
-            border: 1px solid #ccc;
-            border-radius: 8px;
-            font-size: 15px;
-        }
-
-        button {
-            width: 100%;
-            padding: 14px;
-            margin-top: 15px;
-            background: #243b55;
+            background: #0b1020;
             color: white;
-            border: none;
-            border-radius: 8px;
-            font-size: 16px;
-            cursor: pointer;
+            text-align: center;
         }
-
-        button:hover {
-            background: #141e30;
+        nav {
+            padding: 20px;
+            background: #151c32;
         }
-
-        .signup {
-            margin-top: 20px;
-            color: gray;
-            font-size: 14px;
+        nav a {
+            color: #00e5ff;
+            margin: 12px;
+            text-decoration: none;
+        }
+        section {
+            padding: 55px 20px;
+        }
+        h1, h2 {
+            color: #00e5ff;
+        }
+        .card {
+            background: #151c32;
+            padding: 20px;
+            margin: 15px auto;
+            max-width: 500px;
+            border-radius: 12px;
         }
     </style>
 </head>
-
 <body>
 
-    <div class="login-box">
+<nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#education">Education</a>
+    <a href="#skills">Skills</a>
+    <a href="#contact">Contact</a>
+</nav>
 
-        <h1>Welcome Back!</h1>
-        <p>Login to your account</p>
+<section id="home">
+    <h1>Hi, I'm Minhaz</h1>
+    <h2>Future Network Engineer</h2>
+    <p>Exploring technology. Building my future.</p>
+</section>
 
-        <form onsubmit="login(event)">
-
-            <input type="email"
-                   id="email"
-                   placeholder="Enter Email"
-                   required>
-
-            <input type="password"
-                   id="password"
-                   placeholder="Enter Password"
-                   required>
-
-            <button type="submit">LOGIN</button>
-
-        </form>
-
-        <div class="signup">
-            Don't have an account? Sign Up
-        </div>
-
+<section id="about">
+    <div class="card">
+        <h2>About Me</h2>
+        <p>I am a Computer Science Engineering student passionate about technology and innovation.</p>
     </div>
+</section>
 
-    <script>
-        function login(event) {
-            event.preventDefault();
-            alert("Welcome! Login demo successful.");
-        }
-    </script>
+<section id="education">
+    <div class="card">
+        <h2>Education</h2>
+        <p>B.Tech - Computer Science and Engineering</p>
+        <p>Vignan University</p>
+    </div>
+</section>
+
+<section id="skills">
+    <div class="card">
+        <h2>My Skills</h2>
+        <p>C Programming | Python | HTML | CSS</p>
+        <p>Networking Fundamentals</p>
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact Me</h2>
+    <p>Email: your-email@example.com</p>
+</section>
 
 </body>
 </html>
